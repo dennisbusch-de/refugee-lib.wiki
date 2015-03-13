@@ -1,4 +1,3 @@
-= Refugee Lib =
 == Introduction ==
 
 development status: ''working on it on a highly irregular(whenever I feel like it) basis''
